@@ -1,0 +1,30 @@
+// Mock transaction data — used as initial state
+const mockTransactions = [
+  { id: 1,  date: '2025-01-05', desc: 'Monthly Rent',       amount: 18000, category: 'Housing',       type: 'expense' },
+  { id: 2,  date: '2025-01-10', desc: 'Salary Credit',      amount: 75000, category: 'Salary',        type: 'income'  },
+  { id: 3,  date: '2025-01-12', desc: 'Grocery Store',      amount:  3200, category: 'Food',          type: 'expense' },
+  { id: 4,  date: '2025-01-15', desc: 'Uber Rides',         amount:  1400, category: 'Transport',     type: 'expense' },
+  { id: 5,  date: '2025-01-18', desc: 'Netflix + Spotify',  amount:   900, category: 'Entertainment', type: 'expense' },
+  { id: 6,  date: '2025-01-20', desc: 'Freelance Project',  amount: 22000, category: 'Freelance',     type: 'income'  },
+  { id: 7,  date: '2025-01-22', desc: 'Medical Checkup',    amount:  2500, category: 'Health',        type: 'expense' },
+  { id: 8,  date: '2025-01-25', desc: 'Online Shopping',    amount:  5600, category: 'Shopping',      type: 'expense' },
+  { id: 9,  date: '2025-02-01', desc: 'Rent Feb',           amount: 18000, category: 'Housing',       type: 'expense' },
+  { id: 10, date: '2025-02-05', desc: 'Salary Credit',      amount: 75000, category: 'Salary',        type: 'income'  },
+  { id: 11, date: '2025-02-08', desc: 'Restaurant',         amount:  2800, category: 'Food',          type: 'expense' },
+  { id: 12, date: '2025-02-10', desc: 'Petrol',             amount:  1800, category: 'Transport',     type: 'expense' },
+  { id: 13, date: '2025-02-14', desc: 'Valentine Gifts',    amount:  4500, category: 'Shopping',      type: 'expense' },
+  { id: 14, date: '2025-02-18', desc: 'Mutual Fund SIP',    amount: 10000, category: 'Investment',    type: 'expense' },
+  { id: 15, date: '2025-02-20', desc: 'Freelance Invoice',  amount: 15000, category: 'Freelance',     type: 'income'  },
+  { id: 16, date: '2025-02-25', desc: 'Pharmacy',           amount:  1200, category: 'Health',        type: 'expense' },
+  { id: 17, date: '2025-03-01', desc: 'Rent Mar',           amount: 18000, category: 'Housing',       type: 'expense' },
+  { id: 18, date: '2025-03-05', desc: 'Salary Credit',      amount: 75000, category: 'Salary',        type: 'income'  },
+  { id: 19, date: '2025-03-09', desc: 'Zomato Orders',      amount:  3600, category: 'Food',          type: 'expense' },
+  { id: 20, date: '2025-03-12', desc: 'Spotify Premium',    amount:   200, category: 'Entertainment', type: 'expense' },
+  { id: 21, date: '2025-03-15', desc: 'Metro Pass',         amount:  1000, category: 'Transport',     type: 'expense' },
+  { id: 22, date: '2025-03-18', desc: 'Laptop Accessory',   amount:  8000, category: 'Shopping',      type: 'expense' },
+  { id: 23, date: '2025-03-22', desc: 'Dividend Credit',    amount:  5000, category: 'Investment',    type: 'income'  },
+  { id: 24, date: '2025-03-28', desc: 'Gym Membership',     amount:  2000, category: 'Health',        type: 'expense' },
+  { id: 25, date: '2025-03-30', desc: 'Freelance Project',  amount: 28000, category: 'Freelance',     type: 'income'  },
+];
+
+export default mockTransactions;
